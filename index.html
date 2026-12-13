@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>My Task Manager</h1>
+    <p>Organize your day, one task at a time.</p>
+    <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <select id="taskPriority">
+        <option value="High">High Priority</option>
+        <option value="Medium" selected>Medium Priority</option>
+        <option value="Low">Low Priority</option>
+    </select>
+    <input type="date" id="taskDueDate">
+
+    <button id="addTaskBtn">Add Task</button>
+</div>
+    </div>
+    <div class="task-list">
+    <h2>My Tasks</h2>
+    <input type="text" id="searchTask" placeholder="Search your tasks...">
+
+    <select id="taskFilter">
+        <option value="all">All Tasks</option>
+        <option value="pending">Pending Tasks</option>
+        <option value="completed">Completed Tasks</option>
+    </select>
+        <ul id="taskList"></ul>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
